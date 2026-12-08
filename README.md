@@ -36,7 +36,7 @@ Python AI services (ai-services/), one Flask app per model
 - Disease library and medical blog
 - Community posts and comments, with toxic-comment filtering
 - Clinics and appointment booking, with a clinic page for doctors
-- History of past checks
+- User history page
 
 Built with Flutter, BLoC (Cubit) state management, and REST calls to the backend.
 
