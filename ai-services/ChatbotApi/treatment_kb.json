@@ -1,0 +1,356 @@
+{
+    "acne_rosacea": {
+      "topical": [
+        "Metronidazole gel or cream",
+        "Azelaic acid 15–20%",
+        "Ivermectin 1% cream",
+        "Brimonidine gel for facial redness"
+      ],
+      "natural": [
+        "Use daily SPF 30+ sunscreen",
+        "Avoid hot drinks, spicy foods, and alcohol",
+        "Use gentle, fragrance-free cleansers and moisturizers"
+      ],
+      "procedure": [
+        "Laser or IPL therapy for persistent redness",
+        "Oral doxycycline for moderate to severe cases"
+      ]
+    },
+    "actinic_keratosis_basal_carcinoma": {
+      "topical": [
+        "5-Fluorouracil (5-FU) cream",
+        "Imiquimod 5% cream",
+        "Ingenol mebutate gel"
+      ],
+      "natural": [
+        "Use broad-spectrum sunscreen daily",
+        "Avoid excessive sun exposure",
+        "Maintain adequate vitamin D levels"
+      ],
+      "procedure": [
+        "Cryotherapy",
+        "Photodynamic therapy (PDT)",
+        "Surgical excision or curettage"
+      ]
+    },
+    "atopic_dermatitis": {
+      "topical": [
+        "Emollients and moisturizers (ceramide-based)",
+        "Low-potency topical steroids (hydrocortisone 1%)",
+        "Topical calcineurin inhibitors (tacrolimus, pimecrolimus)"
+      ],
+      "natural": [
+        "Lukewarm baths and gentle cleansers",
+        "Avoid allergens and fragrances",
+        "Use humidifiers and soft cotton clothing"
+      ],
+      "procedure": [
+        "Phototherapy (NB-UVB)",
+        "Systemic immunosuppressants for severe cases"
+      ]
+    },
+    "bacterial_infections": {
+      "topical": [
+        "Mupirocin ointment",
+        "Fusidic acid cream",
+        "Topical antiseptics (chlorhexidine)"
+      ],
+      "natural": [
+        "Keep the affected area clean and dry",
+        "Warm compresses to reduce inflammation"
+      ],
+      "procedure": [
+        "Incision and drainage for abscesses",
+        "Oral or IV antibiotics for widespread infection"
+      ]
+    },
+    "bullous_disease": {
+      "topical": [
+        "Topical corticosteroids",
+        "Antibiotic ointments to prevent infection"
+      ],
+      "natural": [
+        "Avoid trauma or friction to blisters",
+        "Maintain good skin hygiene"
+      ],
+      "procedure": [
+        "Systemic corticosteroids",
+        "Immunosuppressive therapy (azathioprine, rituximab)"
+      ]
+    },
+    "contact_dermatitis": {
+      "topical": [
+        "Hydrocortisone 1% cream",
+        "Barrier creams (zinc oxide)",
+        "Antihistamine creams for itching"
+      ],
+      "natural": [
+        "Identify and avoid irritants or allergens",
+        "Cool compresses",
+        "Oatmeal baths for soothing"
+      ],
+      "procedure": [
+        "Systemic corticosteroids for severe reactions",
+        "Patch testing for allergen identification"
+      ]
+    },
+    "dermatofibroma": {
+      "topical": [
+        "Generally not required, benign lesion"
+      ],
+      "natural": [
+        "No treatment needed if asymptomatic"
+      ],
+      "procedure": [
+        "Surgical excision for cosmetic reasons or irritation"
+      ]
+    },
+    "drug_eruptions": {
+      "topical": [
+        "Mild topical corticosteroids",
+        "Moisturizers for skin healing"
+      ],
+      "natural": [
+        "Stop the suspected drug immediately",
+        "Drink plenty of water"
+      ],
+      "procedure": [
+        "Systemic corticosteroids for severe reactions",
+        "Hospitalization for Stevens-Johnson syndrome"
+      ]
+    },
+    "eczema": {
+      "topical": [
+        "Emollients and moisturizers",
+        "Hydrocortisone 1% cream",
+        "Calcineurin inhibitors (tacrolimus)"
+      ],
+      "natural": [
+        "Avoid harsh soaps and fragrances",
+        "Lukewarm baths",
+        "Reduce stress"
+      ],
+      "procedure": [
+        "Phototherapy (NB-UVB)",
+        "Systemic immunomodulators for severe eczema"
+      ]
+    },
+    "fungal_infections": {
+      "topical": [
+        "Clotrimazole cream",
+        "Terbinafine 1% cream",
+        "Ketoconazole shampoo (for scalp)"
+      ],
+      "natural": [
+        "Keep area dry and clean",
+        "Use breathable cotton clothing"
+      ],
+      "procedure": [
+        "Oral antifungals (fluconazole, itraconazole)",
+        "Nail avulsion for fungal nail infections"
+      ]
+    },
+    "hair_disorders": {
+      "topical": [
+        "Minoxidil 5% solution or foam",
+        "Ketoconazole shampoo (for seborrheic alopecia)"
+      ],
+      "natural": [
+        "Balanced diet rich in protein, iron, and zinc",
+        "Reduce stress and avoid tight hairstyles"
+      ],
+      "procedure": [
+        "PRP therapy (Platelet-Rich Plasma)",
+        "Hair transplant surgery"
+      ]
+    },
+    "herpes_hp_stds": {
+      "topical": [
+        "Acyclovir cream",
+        "Lidocaine gel for pain relief"
+      ],
+      "natural": [
+        "Keep lesions dry and clean",
+        "Avoid sexual contact during outbreaks"
+      ],
+      "procedure": [
+        "Oral antivirals (acyclovir, valacyclovir)",
+        "Laser ablation for persistent genital warts"
+      ]
+    },
+    "infestations_bites": {
+      "topical": [
+        "Permethrin 5% cream (for scabies)",
+        "Calamine lotion for itching"
+      ],
+      "natural": [
+        "Cold compresses",
+        "Oatmeal baths for itching relief"
+      ],
+      "procedure": [
+        "Oral ivermectin for resistant scabies",
+        "Medical removal of embedded ticks"
+      ]
+    },
+    "lupus_connective_tissue": {
+      "topical": [
+        "Corticosteroid creams for skin lesions",
+        "Calcineurin inhibitors"
+      ],
+      "natural": [
+        "Sun protection and daily SPF use",
+        "Balanced diet and vitamin D"
+      ],
+      "procedure": [
+        "Systemic corticosteroids",
+        "Immunosuppressants (hydroxychloroquine)"
+      ]
+    },
+    "melanocytic_nevi": {
+      "topical": [
+        "No topical treatment necessary for benign moles"
+      ],
+      "natural": [
+        "Self-monitor moles for size/color changes",
+        "Sun protection"
+      ],
+      "procedure": [
+        "Surgical excision if suspicious or for cosmetic reasons",
+        "Dermoscopic monitoring"
+      ]
+    },
+    "melanoma": {
+      "topical": [
+        "No effective topical therapy"
+      ],
+      "natural": [
+        "Sun avoidance and protective clothing"
+      ],
+      "procedure": [
+        "Surgical excision with clear margins",
+        "Immunotherapy or targeted therapy for advanced cases"
+      ]
+    },
+    "nail_diseases": {
+      "topical": [
+        "Antifungal nail lacquer (ciclopirox, amorolfine)",
+        "Topical corticosteroids for inflammatory nail disease"
+      ],
+      "natural": [
+        "Keep nails trimmed and clean",
+        "Avoid trauma and moisture"
+      ],
+      "procedure": [
+        "Oral antifungals",
+        "Partial or full nail removal if necessary"
+      ]
+    },
+    "pigmentation_disorders": {
+      "topical": [
+        "Hydroquinone 2–4%",
+        "Azelaic acid 20%",
+        "Retinoid creams"
+      ],
+      "natural": [
+        "Sun protection and daily sunscreen",
+        "Aloe vera gel for mild pigmentation"
+      ],
+      "procedure": [
+        "Chemical peels",
+        "Laser therapy for hyperpigmentation"
+      ]
+    },
+    "psoriasis_lichen_planus": {
+      "topical": [
+        "Calcipotriol (vitamin D analog)",
+        "Medium to high potency corticosteroids",
+        "Coal tar preparations"
+      ],
+      "natural": [
+        "Moisturizing and stress management",
+        "Avoid cold/dry climates"
+      ],
+      "procedure": [
+        "Phototherapy (NB-UVB)",
+        "Systemic methotrexate for severe cases"
+      ]
+    },
+    "seborrheic_keratosis": {
+      "topical": [
+        "Urea or lactic acid creams for softening",
+        "Hydrogen peroxide 40% solution (physician use)"
+      ],
+      "natural": [
+        "No treatment needed unless symptomatic"
+      ],
+      "procedure": [
+        "Cryotherapy",
+        "Curettage or electrocautery"
+      ]
+    },
+    "systemic_disease": {
+      "topical": [
+        "Treat symptomatically depending on manifestation"
+      ],
+      "natural": [
+        "Healthy diet, exercise, and hydration"
+      ],
+      "procedure": [
+        "Address underlying systemic cause (e.g., diabetes, thyroid disease)"
+      ]
+    },
+    "urticaria_hives": {
+      "topical": [
+        "Soothing calamine lotion",
+        "Low-potency corticosteroid cream"
+      ],
+      "natural": [
+        "Avoid allergens and hot environments",
+        "Cold compresses for itching"
+      ],
+      "procedure": [
+        "Oral antihistamines",
+        "Epinephrine injection for anaphylaxis"
+      ]
+    },
+    "vascular_lesions": {
+      "topical": [
+        "No effective topical options"
+      ],
+      "natural": [
+        "Avoid heat and alcohol if prone to flushing"
+      ],
+      "procedure": [
+        "Laser therapy (pulsed-dye or Nd:YAG)",
+        "Sclerotherapy for varicose veins"
+      ]
+    },
+    "vasculitis": {
+      "topical": [
+        "Topical corticosteroids for skin lesions"
+      ],
+      "natural": [
+        "Rest and elevation of affected limbs"
+      ],
+      "procedure": [
+        "Systemic corticosteroids",
+        "Immunosuppressive therapy (azathioprine, cyclophosphamide)"
+      ]
+    },
+    "warts_molluscum_viral": {
+      "topical": [
+        "Salicylic acid 17–40%",
+        "Podophyllotoxin cream (for genital warts)"
+      ],
+      "natural": [
+        "Keep skin clean and avoid picking lesions",
+        "Boost immunity with balanced nutrition"
+      ],
+      "procedure": [
+        "Cryotherapy",
+        "Curettage or electrocautery",
+        "Laser therapy for resistant warts"
+      ]
+    }
+  }
+  

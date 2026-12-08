@@ -1,0 +1,9 @@
+flask
+flask-cors
+transformers>=4.0.0
+torch
+numpy
+scikit-learn
+joblib
+gunicorn
+emoji==0.6.0

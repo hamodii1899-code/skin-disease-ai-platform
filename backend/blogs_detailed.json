@@ -1,0 +1,389 @@
+[
+    {
+        "name":  "Acne Rosacea",
+        "images":  [
+                       "uploads/diseases/acne_rosacea-1.jpg",
+                       "uploads/diseases/acne_rosacea-2.jpg",
+                       "uploads/diseases/acne_rosacea-3.jpg"
+                   ],
+        "description":  "Chronic inflammatory skin condition combining features of acne vulgaris and rosacea.",
+        "symptoms":  [
+                         "Facial redness",
+                         "Papules",
+                         "Pustules",
+                         "Visible blood vessels",
+                         "Burning sensation"
+                     ],
+        "treatment":  "Topical metronidazole, oral antibiotics, avoid triggers (spicy food, alcohol, heat)."
+    },
+    {
+        "name":  "Actinic Keratosis Basal Carcinoma",
+        "images":  [
+                       "uploads/diseases/actinic_keratosis_basal_carcinoma-1.jpg",
+                       "uploads/diseases/actinic_keratosis_basal_carcinoma-2.jpg",
+                       "uploads/diseases/actinic_keratosis_basal_carcinoma-3.jpg"
+                   ],
+        "description":  "Pre-cancerous lesions and basal cell carcinoma caused by sun damage.",
+        "symptoms":  [
+                         "Rough scaly patches",
+                         "Pearly nodules",
+                         "Crusting",
+                         "Itching",
+                         "Bleeding"
+                     ],
+        "treatment":  "Cryotherapy, topical 5-fluorouracil, photodynamic therapy, surgical removal."
+    },
+    {
+        "name":  "Atopic Dermatitis",
+        "images":  [
+                       "uploads/diseases/atopic_dermatitis-1.jpg",
+                       "uploads/diseases/atopic_dermatitis-2.jpg",
+                       "uploads/diseases/atopic_dermatitis-3.jpg"
+                   ],
+        "description":  "Chronic eczema with itchy, inflamed skin, often in allergy-prone individuals.",
+        "symptoms":  [
+                         "Itching",
+                         "Red patches",
+                         "Dry skin",
+                         "Crusting",
+                         "Thickened skin"
+                     ],
+        "treatment":  "Moisturizers, topical steroids, antihistamines, avoid allergens."
+    },
+    {
+        "name":  "Bacterial Infections",
+        "images":  [
+                       "uploads/diseases/bacterial_infections-1.jpg",
+                       "uploads/diseases/bacterial_infections-2.jpg",
+                       "uploads/diseases/bacterial_infections-3.jpg"
+                   ],
+        "description":  "Infections like cellulitis, impetigo, caused by bacteria.",
+        "symptoms":  [
+                         "Redness",
+                         "Pus",
+                         "Swelling",
+                         "Warmth",
+                         "Pain"
+                     ],
+        "treatment":  "Topical or oral antibiotics, hygiene maintenance, wound care."
+    },
+    {
+        "name":  "Bullous Disease",
+        "images":  {
+
+                   },
+        "description":  "Blistering disorders like pemphigus, characterized by fluid-filled lesions.",
+        "symptoms":  [
+                         "Blisters",
+                         "Erosions",
+                         "Crusting",
+                         "Pain",
+                         "Itching"
+                     ],
+        "treatment":  "Systemic corticosteroids, immunosuppressants, wound care."
+    },
+    {
+        "name":  "Contact Dermatitis",
+        "images":  {
+
+                   },
+        "description":  "Skin inflammation from contact with irritants or allergens.",
+        "symptoms":  [
+                         "Red rash",
+                         "Itching",
+                         "Burning",
+                         "Blisters",
+                         "Dry skin"
+                     ],
+        "treatment":  "Avoidance of irritants, topical corticosteroids, moisturizers."
+    },
+    {
+        "name":  "Dermatofibroma",
+        "images":  {
+
+                   },
+        "description":  "Benign skin nodule usually on limbs, often after trauma.",
+        "symptoms":  [
+                         "Firm bump",
+                         "Brown/red nodule",
+                         "Tenderness",
+                         "Dimpling on pressure"
+                     ],
+        "treatment":  "No treatment needed, excision if symptomatic."
+    },
+    {
+        "name":  "Drug Eruptions",
+        "images":  {
+
+                   },
+        "description":  "Skin reactions to medications ranging from rashes to severe conditions.",
+        "symptoms":  [
+                         "Rash",
+                         "Itching",
+                         "Blisters",
+                         "Fever",
+                         "Swelling"
+                     ],
+        "treatment":  "Discontinue offending drug, antihistamines, corticosteroids."
+    },
+    {
+        "name":  "Eczema",
+        "images":  {
+
+                   },
+        "description":  "Inflammatory skin conditions causing redness, itching, and dryness.",
+        "symptoms":  [
+                         "Redness",
+                         "Itching",
+                         "Dry skin",
+                         "Cracking",
+                         "Blisters"
+                     ],
+        "treatment":  "Moisturizers, topical steroids, avoid irritants, antihistamines."
+    },
+    {
+        "name":  "Fungal Infections",
+        "images":  {
+
+                   },
+        "description":  "Infections like ringworm, athlete\u0027s foot, candidiasis.",
+        "symptoms":  [
+                         "Itching",
+                         "Scaling",
+                         "Red patches",
+                         "Blisters",
+                         "Circular rash"
+                     ],
+        "treatment":  "Topical or oral antifungals, hygiene, dry skin maintenance."
+    },
+    {
+        "name":  "Hair Disorders",
+        "images":  {
+
+                   },
+        "description":  "Conditions affecting hair growth and quality.",
+        "symptoms":  [
+                         "Hair loss",
+                         "Scalp itching",
+                         "Redness",
+                         "Scaling",
+                         "Bumps"
+                     ],
+        "treatment":  "Topical minoxidil, corticosteroids, antifungals, underlying cause management."
+    },
+    {
+        "name":  "Herpes HP STDs",
+        "images":  {
+
+                   },
+        "description":  "Viral infections like herpes, warts with skin manifestations.",
+        "symptoms":  [
+                         "Painful sores",
+                         "Blisters",
+                         "Warts",
+                         "Itching",
+                         "Redness"
+                     ],
+        "treatment":  "Antivirals (acyclovir), cryotherapy, podophyllin, safe sex practices."
+    },
+    {
+        "name":  "Infestations Bites",
+        "images":  {
+
+                   },
+        "description":  "Parasite-related skin conditions like scabies, lice, bites.",
+        "symptoms":  [
+                         "Itching",
+                         "Red bumps",
+                         "Tracks under skin",
+                         "Swelling",
+                         "Crusting"
+                     ],
+        "treatment":  "Topical permethrin, oral ivermectin, antihistamines."
+    },
+    {
+        "name":  "Lupus Connective Tissue",
+        "images":  {
+
+                   },
+        "description":  "Autoimmune diseases like lupus with skin involvement.",
+        "symptoms":  [
+                         "Butterfly rash",
+                         "Photosensitivity",
+                         "Mouth ulcers",
+                         "Red patches",
+                         "Joint pain"
+                     ],
+        "treatment":  "Sunscreen, topical steroids, immunosuppressants, antimalarials (hydroxychloroquine)."
+    },
+    {
+        "name":  "Melanocytic Nevi",
+        "images":  {
+
+                   },
+        "description":  "Benign moles of melanocytes, varying in size and color.",
+        "symptoms":  [
+                         "Pigmented spot",
+                         "Symmetrical",
+                         "Flat or raised",
+                         "Stable size",
+                         "No pain"
+                     ],
+        "treatment":  "Monitoring, excision if changes or irritation occur."
+    },
+    {
+        "name":  "Melanoma",
+        "images":  {
+
+                   },
+        "description":  "Aggressive skin cancer from melanocytes.",
+        "symptoms":  [
+                         "Irregular mole",
+                         "Color variation",
+                         "Asymmetry",
+                         "Bleeding",
+                         "Rapid growth"
+                     ],
+        "treatment":  "Surgical excision, immunotherapy, chemotherapy, regular screening."
+    },
+    {
+        "name":  "Nail Diseases",
+        "images":  {
+
+                   },
+        "description":  "Disorders affecting nail health.",
+        "symptoms":  [
+                         "Discoloration",
+                         "Thickening",
+                         "Brittleness",
+                         "Pain",
+                         "Detachment"
+                     ],
+        "treatment":  "Antifungals, corticosteroids, nail hygiene, treating underlying conditions."
+    },
+    {
+        "name":  "Pigmentation Disorders",
+        "images":  {
+
+                   },
+        "description":  "Conditions affecting skin color like vitiligo, melasma.",
+        "symptoms":  [
+                         "White patches",
+                         "Dark patches",
+                         "Uneven tone",
+                         "Photosensitivity"
+                     ],
+        "treatment":  "Topical corticosteroids, laser therapy, sun protection."
+    },
+    {
+        "name":  "Psoriasis Lichen Planus",
+        "images":  {
+
+                   },
+        "description":  "Chronic inflammatory conditions with scaly or purple lesions.",
+        "symptoms":  [
+                         "Scaly plaques",
+                         "Purple bumps",
+                         "Itching",
+                         "Thickened skin",
+                         "Cracking"
+                     ],
+        "treatment":  "Topical steroids, phototherapy, immunosuppressants."
+    },
+    {
+        "name":  "Seborrheic Keratosis",
+        "images":  {
+
+                   },
+        "description":  "Common benign skin growths in adults.",
+        "symptoms":  [
+                         "Waxy lesion",
+                         "Tan to brown",
+                         "Rough surface",
+                         "No pain",
+                         "Slow growth"
+                     ],
+        "treatment":  "No treatment needed, removal for cosmetic reasons."
+    },
+    {
+        "name":  "Systemic Disease",
+        "images":  {
+
+                   },
+        "description":  "Skin signs of internal diseases like diabetes or liver issues.",
+        "symptoms":  [
+                         "Yellow skin",
+                         "Dark neck patches",
+                         "Dryness",
+                         "Itching"
+                     ],
+        "treatment":  "Manage underlying disease, symptomatic skin care."
+    },
+    {
+        "name":  "Urticaria Hives",
+        "images":  {
+
+                   },
+        "description":  "Raised, itchy welts due to allergies or stress.",
+        "symptoms":  [
+                         "Itchy welts",
+                         "Redness",
+                         "Swelling",
+                         "Burning sensation"
+                     ],
+        "treatment":  "Antihistamines, corticosteroids, avoid triggers."
+    },
+    {
+        "name":  "Vascular Lesions",
+        "images":  {
+
+                   },
+        "description":  "Blood vessel abnormalities like hemangiomas.",
+        "symptoms":  [
+                         "Red patches",
+                         "Purple spots",
+                         "Bleeding",
+                         "Raised lesions"
+                     ],
+        "treatment":  "Laser therapy, sclerotherapy, observation."
+    },
+    {
+        "name":  "Vasculitis",
+        "images":  {
+
+                   },
+        "description":  "Inflamed blood vessels causing skin damage.",
+        "symptoms":  [
+                         "Purpura",
+                         "Ulcers",
+                         "Pain",
+                         "Red patches"
+                     ],
+        "treatment":  "Steroids, immunosuppressants, manage triggers."
+    },
+    {
+        "name":  "Warts Molluscum Viral",
+        "images":  {
+
+                   },
+        "description":  "Viral skin growths: HPV warts, molluscum contagiosum.",
+        "symptoms":  [
+                         "Rough growths",
+                         "Pearly papules",
+                         "Central dimple",
+                         "Itching"
+                     ],
+        "treatment":  "Cryotherapy, topical treatments, laser removal."
+    },
+    {
+        "name":  "Unknown",
+        "images":  {
+
+                   },
+        "description":  "Unidentified or unclassified skin condition",
+        "symptoms":  {
+
+                     },
+        "treatment":  null
+    }
+]

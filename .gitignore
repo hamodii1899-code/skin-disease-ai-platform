@@ -1,0 +1,29 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# dependencies and builds
+node_modules/
+__pycache__/
+*_env/
+venv/
+.venv/
+.dart_tool/
+build/
+.gradle/
+.idea/
+local.properties
+
+# uploads, models and datasets (large or medical data)
+backend/uploads/
+*.pt
+*.pth
+*.h5
+*.pkl
+*.npz
+*.safetensors
+*.bin
+*.onnx
+*.zip
+.cxx/
